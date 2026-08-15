@@ -107,18 +107,6 @@ Model / Banco de dados
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=gabrielki09&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielki09&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 **Sempre estudando, quebrando a cabeça e transformando ideia em código.**
