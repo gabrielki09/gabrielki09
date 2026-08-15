@@ -45,9 +45,6 @@ O projeto gera arquivos base para:
 
 - model;
 - migration;
-- request;
-- response;
-- seed;
 - controller;
 - repository pattern.
 
