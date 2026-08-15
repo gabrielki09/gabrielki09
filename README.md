@@ -4,7 +4,7 @@
 
 🎯 **Focusing**
 
-Desenvolvedor em evolução, construindo projetos práticos com foco em **back-end**, **APIs**, **arquitetura em camadas**, **automação de desenvolvimento** e aplicações full stack.
+Desenvolvedor em evolução, construindo projetos práticos com foco em **back-end**, **APIs**, **arquitetura em camadas**, **automação de desenvolvimento** e no tempo livre aplicações full stack.
 
 </div>
 
@@ -25,12 +25,10 @@ Tenho trabalhado principalmente com **Go**, **PHP/Laravel**, **Vue 3/Quasar**, *
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
 ![Quasar](https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 </div>
 
@@ -96,33 +94,11 @@ Model / Banco de dados
 ```
 
 **Tecnologias:** Laravel, PHP, Composer, PostgreSQL/Supabase e Docker.
-
----
-
-### Room-Booking-API
-
-API em Go estruturada com `cmd/`, `internal/`, Docker e PostgreSQL, voltada para estudo e construção de serviços back-end.
-
----
-
-## O que você encontra por aqui
-
-```txt
-APIs em Go
-Projetos Laravel
-Aplicações Vue/Quasar
-Estudos de C# e SQL
-Repository Pattern
-Docker e ambientes locais
-PostgreSQL
-Ferramentas de scaffold e produtividade
-```
-
 ---
 
 ## Foco atual
 
-- Evoluir em Go para construção de APIs e ferramentas CLI.
+- Evoluir em Laravel e Go para construção de APIs e ferramentas CLI.
 - Melhorar arquitetura de projetos com separação clara de responsabilidades.
 - Automatizar criação de módulos e estruturas repetitivas.
 - Praticar boas práticas de back-end, banco de dados e deploy.
