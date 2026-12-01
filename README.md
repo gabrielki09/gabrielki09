@@ -54,7 +54,7 @@ Sistema de gestão comercial que criei para ajudar minha mãe a organizar as ven
 
 Aplicação para solicitar e agendar coletas de resíduos. O fluxo de aceite considera as cidades atendidas, as categorias de resíduos e os horários de atendimento de coletores individuais e empresas.
 
-**Stack** · PHP, Laravel, Vue 3, Quasar e TypeScript.
+**Stack** · Go, PostgreSQL, Vue 3, Quasar, TypeScript e Docker.
 
 ---
 
