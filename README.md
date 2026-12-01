@@ -2,9 +2,7 @@
 
 # Gabriel K.I
 
-🎯 **Focusing**
-
-Desenvolvedor em evolução, construindo projetos práticos com foco em **back-end**, **APIs**, **arquitetura em camadas**, **automação de desenvolvimento** e no tempo livre aplicações full stack.
+**Desenvolvimento back-end com Go e Laravel · Qualidade de software**
 
 </div>
 
@@ -12,7 +10,7 @@ Desenvolvedor em evolução, construindo projetos práticos com foco em **back-e
 
 ## Sobre mim
 
-Atualmente venho estudando e desenvolvendo soluções com uma pegada bem prática: criar sistemas que resolvem problemas reais, organizam processos e ajudam no dia a dia de quem usa.
+Trabalho como analista de qualidade de software e desenvolvo APIs, ferramentas de linha de comando e aplicações web. Gosto de entender as regras de negócio, modelar os dados e testar os fluxos de ponta a ponta.
 
 Tenho trabalhado principalmente com **Go**, **PHP/Laravel**, **Vue 3/Quasar**, **TypeScript**, **PostgreSQL** e **Docker**, explorando desde APIs e CRUDs até sistemas com autenticação, relatórios, PDV, estoque e scaffolds para acelerar a criação de novos módulos.
 
@@ -37,61 +35,33 @@ Tenho trabalhado principalmente com **Go**, **PHP/Laravel**, **Vue 3/Quasar**, *
 
 ## Projetos em destaque
 
-### go-scaffold-gk
+### [RefStore](https://github.com/gabrielki09/ref-store)
 
-Scaffold em Go para acelerar a criação de estruturas comuns em aplicações com PostgreSQL.
-
-O projeto gera arquivos base para:
-
-- model;
-- migration;
-- controller;
-- repository pattern.
-
-É uma ferramenta voltada para produtividade e padronização de projetos Go.
-
-**Tecnologias:** Go, PostgreSQL, pgx, migrations, repository pattern.
+Ferramenta de linha de comando em **Go** para armazenar e restaurar arquivos com deduplicação. Lê os arquivos em blocos de 64 KiB, usa SHA-256 para identificar blocos iguais e registra a ordem deles em um manifesto JSON. Na restauração, confere o tamanho e o hash do arquivo antes de gravá-lo no destino.
 
 ---
 
-### Achadinhos da Ju
+### [Achadinhos da Ju](https://github.com/gabrielki09/AchadinhosDaJu)
 
-Sistema web full stack criado para auxiliar no gerenciamento de vendas de roupas, estoque, compras, clientes, caixa e relatórios.
+Sistema de gestão comercial que criei para ajudar minha mãe a organizar as vendas de roupas. Reúne PDV, estoque por tamanho, compras, cadastro de clientes, caixa e relatórios em PDF. O fluxo de pagamento usa uma transação no banco para registrar as alterações da operação.
 
-O projeto nasceu com objetivo prático: ajudar na organização de uma pequena operação comercial, além de servir como estudo de desenvolvimento full stack, Docker e deploy.
-
-**Front-end:** Vue 3, Quasar, TypeScript, Tailwind CSS, Vue Router, Axios.  
-**Back-end:** Go, JWT, PostgreSQL, pgx, Docker, geração de PDF.
-
-Funcionalidades principais:
-
-- autenticação;
-- dashboard administrativo;
-- cadastro de produtos e clientes;
-- controle de compras;
-- PDV;
-- caixa;
-- relatórios em PDF.
+**Stack** · Go, PostgreSQL, Vue 3, Quasar, TypeScript e Docker.
 
 ---
 
-### AddressCrud
+### [EcoRadar](https://github.com/gabrielki09/Ecoradar)
 
-API em Laravel voltada para cadastro e consulta de endereços, usando uma arquitetura em camadas baseada em Repository Pattern.
+Aplicação para solicitar e agendar coletas de resíduos. O fluxo de aceite considera as cidades atendidas, as categorias de resíduos e os horários de atendimento de coletores individuais e empresas.
 
-O projeto explora separação entre:
+**Stack** · PHP, Laravel, Vue 3, Quasar e TypeScript.
 
-```txt
-Controller
-    ↓
-Service / DTO
-    ↓
-Repository / Interface
-    ↓
-Model / Banco de dados
-```
+---
 
-**Tecnologias:** Laravel, PHP, Composer, PostgreSQL/Supabase e Docker.
+## Outros projetos
+
+- [go-scaffold-gk](https://github.com/gabrielki09/go-scaffold-gk) · CLI em Go que gera arquivos para modelos, migrations, controllers e repositórios.
+- [AddressCrud](https://github.com/gabrielki09/AddressCrud) · API em Laravel para cadastro e consulta de endereços, estruturada em controllers, serviços e repositórios.
+
 ---
 
 ## Foco atual
