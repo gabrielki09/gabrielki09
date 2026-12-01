@@ -24,7 +24,6 @@ Tenho trabalhado principalmente com **Go**, **PHP/Laravel**, **Vue 3/Quasar**, *
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
@@ -38,6 +37,8 @@ Tenho trabalhado principalmente com **Go**, **PHP/Laravel**, **Vue 3/Quasar**, *
 ### [RefStore](https://github.com/gabrielki09/ref-store)
 
 Ferramenta de linha de comando em **Go** para armazenar e restaurar arquivos com deduplicação. Lê os arquivos em blocos de 64 KiB, usa SHA-256 para identificar blocos iguais e registra a ordem deles em um manifesto JSON. Na restauração, confere o tamanho e o hash do arquivo antes de gravá-lo no destino.
+
+**Stack** · Go.
 
 ---
 
@@ -61,6 +62,7 @@ Aplicação para solicitar e agendar coletas de resíduos. O fluxo de aceite con
 
 - [go-scaffold-gk](https://github.com/gabrielki09/go-scaffold-gk) · CLI em Go que gera arquivos para modelos, migrations, controllers e repositórios.
 - [AddressCrud](https://github.com/gabrielki09/AddressCrud) · API em Laravel para cadastro e consulta de endereços, estruturada em controllers, serviços e repositórios.
+- [docker-compose-pre-set](https://github.com/gabrielki09/docker-compose-pre-set) · CLI em Go que gera arquivo compose pré configurado para gerencimaneto docker.
 
 ---
 
